@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.3 - 2026-12-02
+
+### Changed
+- Base image moved from `python:3.12.15-slim-bookworm` (Debian 12) to `python:3.12.16-slim-trixie` (Debian 13), pinned by multi-arch index digest. The image build runs `apt-get upgrade` so Debian security fixes published after the base image (e.g. `apt`, `libzstd1`, `zlib1g`) are applied.
+- `pytigo` 0.4.5 → 0.4.6 (credentials masked in `repr()`).
+
+### Unchanged
+- `/metrics`, Prometheus metric names, and the `/status` HTML/JSON fields.
+
 ## 0.5.2 - 2026-10-27
 
 ### Changed

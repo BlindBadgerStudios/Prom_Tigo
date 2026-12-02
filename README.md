@@ -175,7 +175,7 @@ The container is configured with:
 - `no-new-privileges`
 
 The image runs as a non-root `app` user, is based on a digest-pinned
-`python:3.12.15-slim-bookworm`, ships only runtime dependencies (`requirements.txt`; test tools
+`python:3.12.16-slim-trixie` (Debian 13, OS packages upgraded at build time), ships only runtime dependencies (`requirements.txt`; test tools
 are in `requirements-dev.txt`), and has a `HEALTHCHECK` that fetches `/metrics` with Python's
 `urllib` (it honors `LISTEN_PORT`).
 
