@@ -1,5 +1,8 @@
 # Prom_Tigo
 
+> [!WARNING]
+> **This project has been abandoned.** It should still work, but development has stopped because the primary author no longer uses it, having migrated to local TigoTell telemetry.
+
 Prometheus exporter for near real-time Tigo solar telemetry using the PyTigo client.
 
 The exporter is intentionally focused on Prometheus-friendly current state rather than
