@@ -1,7 +1,7 @@
 # Prom_Tigo
 
 > [!WARNING]
-> **This project has been abandoned.** It should still work, but development has stopped because the primary author no longer uses it, having migrated to local TigoTell telemetry.
+> **This project has been abandoned.** It should still work, but development has stopped because the primary author no longer uses it, having moved to TigoTell and local monitoring.
 
 Prometheus exporter for near real-time Tigo solar telemetry using the PyTigo client.
 
